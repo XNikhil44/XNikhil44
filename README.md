@@ -27,15 +27,15 @@ Runtime firewall, governance and adversarial testing for LLM agents. Guards inpu
 Multi-agent system that answers research questions with citations from arXiv, web search and Wikipedia. Hybrid retrieval (BM25 + embeddings + cross-encoder), a self-review loop and a published evaluation with its limits.<br/>
 `Python` `LangGraph` `React` `TypeScript` `FastAPI`
 
-### 💉 [SQL Injection Detector](https://github.com/XNikhil44/SQL_INJECTION_DETECTOR)
+### 💉 [SQL Injection Detector](https://github.com/XNikhil44/SQL_INJECTION_DETECTOR) · [Live demo](https://sql-injection-detector-five.vercel.app)
 Detects SQL injection in user input and web-server logs using signature rules and an optional AI second opinion.<br/>
 `Python` `FastAPI` `SQLite` `Nmap`
 
-### 🔐 [Password Checker](https://github.com/XNikhil44/password-checker)
+### 🔐 [Password Checker](https://github.com/XNikhil44/password-checker) · [Live demo](https://password-checker-sable.vercel.app)
 Password strength and breach checker. Uses k-anonymity, so the password never leaves the browser.<br/>
 `JavaScript` `Vercel` `Gemini API`
 
-### 🎯 [SIH 2026 Problem Statement Finder](https://github.com/XNikhil44/sih-pro-finder)
+### 🎯 [SIH 2026 Problem Statement Finder](https://github.com/XNikhil44/sih-pro-finder) · [Live demo](https://sih-pro-finder.onrender.com/)
 Search, filter and sort all Smart India Hackathon 2026 problem statements, including by competition level.<br/>
 `Node.js` `Express` `JavaScript`
 
